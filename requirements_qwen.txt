@@ -1,0 +1,11 @@
+# Install into your existing ragebait-detection .venv AFTER installing CUDA PyTorch.
+# Do not install/replace torch with the CPU-only wheel.
+transformers>=4.57,<6
+accelerate>=1.8
+peft>=0.17
+bitsandbytes>=0.46
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+openpyxl>=3.1
+safetensors>=0.5

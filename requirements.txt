@@ -1,0 +1,15 @@
+# Shared data preparation, classical models and analysis dependencies.
+# Install CUDA-enabled PyTorch separately before running DistilBERT or Qwen.
+# These are dependency requirements, not a frozen copy of the original environment.
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+openpyxl>=3.1
+matplotlib
+joblib
+xlsxwriter
+catboost
+
+# DistilBERT (the Transformer/Accelerate ranges follow the Qwen requirements).
+transformers>=4.57,<6
+accelerate>=1.8

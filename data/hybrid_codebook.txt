@@ -1,0 +1,51 @@
+AUDIENCE ADDRESS (0/1)
+Definition: Content that directly addresses, involves or positions the audience as a participant in the message
+Coding rule: Does the content directly address or involve the reader/viewer as a participant, for example through second-person pronouns or explicit appeals to "you", "we" or "us"?
+
+CALL TO ACTION (0/1)
+Definition: Content that explicitly encourages or instructs the audience to perform one or more actions. Examples include requests to comment, reply, share, repost, tag, subscribe, vote in a poll, click a link, or otherwise respond.
+Coding rule: Does the content explicitly  ask or encourage the audience to respond, participate or interact?
+
+INSULTS (0/1)
+Definition: Content that uses derogatory labels, personal attacks, or demeaning characterizations directed at a person, group, institution, lifestyle or other target.
+Coding rule: Does the content directly insult or use derogatory labels toward a person, group, institution or other identifiable target?
+
+MOCKERY/HUMILIATION (0/1)
+Definition: Content that ridicules, belittles, embarrasses, or portrays a target as foolish, pathetic, ridiculous, or deserving of contempt.
+Coding rule: Does the content humiliate or make a mockery of a target?
+
+INFLAMMATORY LANGUAGE (0/1)
+Definition: Language that is strongly confrontational, vulgar, profane, offensive, or otherwise likely to inflame. This can include profanity, slurs, hostile wording and deliberately offensive formulations.
+Coding rule: Does the content use profane, vulgar, offensive, or hostile language in a way that increases its provocative nature?
+
+DENIGRATION OF VALUED TARGET (0/1)
+Definition: Content that disparages, belittles, mocks, or devalues a person, group, institution, symbol, tradition, or cultural object that is likely to be valued or identity-relevant to part of the audience.
+Coding rule: Code 1 when the post explicitly attacks or demeans a target in a way that appears likely to provoke people because they admire, identify with, or care strongly about that target. Code 0 when the content merely criticizes or disagrees with the target without denigrating it, or when there is no reasonable indication that the target is identity-relevant or valued by an audience. (Celebes, sports teams, political/religious figures etc.)
+
+EXAGGERATION (0/1)
+Definition: Exaggeration and sensationalism is when something is presented in an unusually extreme, shocking, dramatic, or overstated manner. Can also be through the language.
+Coding rule: Does the content exaggerate or sensationalize its subject through extreme, dramatic, absolutist or shocking presentation? Is the content written with an excess of question- and exclamation marks, or written in CAPS LOCK?
+
+DELIBERATE ERROR (0/1)
+Definition: Content that confidently presents an obviously incorrect, absurd, or easily falsifiable claim in a way that appears likely to invite users to correct the sender. Can include factual falsehoods, mispronounciations, incorrect procedures, or basic mistakes that viewers are likely to notice and respond to
+Coding rule: Does the content contain an obvious or readily verifiable error that appears likely to prompt the audience to correct the sender?
+
+HARM/GOAL OBSTRUCTION (0/1)
+Definition: When an event, action or situation is presented as harmful, threatening, depriving, or obstructing something valued.
+Coding rule: Does the content portray something important or valued as being harmed, threatened, taken away, or obstructed?
+
+BLAME (0/1)
+Definition: Content that attributes a negative event or outcome to an identifiable person, group, institution or other actor and presents that actor as responsible.
+Coding rule: Does the content blame an actor for a negative event, outcome or consequence?
+
+UNFAIRNESS/NORM VIOLATION (0/1)
+Definition: Content that is framed as unjust, unfair, undeserved, offensive toward or violating expected social or moral standards.
+Coding rule: Does the content present what happened as unfair, undeserved or as a violation of how people ought to behave or be treated?
+
+EXPRESSION OF ANGER (0/1)
+Definition: Content that actively expresses anger while not necessarily calling for the audience to feel anger.
+Coding rule: Does the content contain clear signs of the poster expressing anger?
+
+CONTENTIOUS TOPIC (0/1)
+Definition: Content that concerns an issue that is socially, politically, morally or culturally contested and around which opposing groups commonly hold strongly conflicting positions. (Immigration, sexuality, gender, race, religion, abortion, guns, climate change, crime etc.)
+Coding rule: Does the content concern any contentious topic?

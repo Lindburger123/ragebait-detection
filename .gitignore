@@ -1,0 +1,34 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Restricted research material and generated artifacts
+/data/raw/
+/data/processed/
+/private/
+/interviews/
+/outputs/
+/saved_models/
+/catboost_info/
+
+# Local archives and model weights
+*.zip
+*.7z
+*.tar.gz
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.cbm
